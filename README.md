@@ -18,10 +18,8 @@ psycopg-binary 3.3.6
 ## Executing program
 
 # Authors
-Gustav Leth-Espensen gustavle@hotmail.com
-Amalie Fransiska Heugert Mørck 
 Viktor Lønberg Bilde
-
+M1nten
 # Version History
 
 

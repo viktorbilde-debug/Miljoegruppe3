@@ -147,6 +147,7 @@ def extract_from_specialisterne_API(datetime:str, limit:int, offset:int):
       
     headers = {
     "Authorization": "Bearer 3e150494-280d-425d-ac28-c5dcf41c29ba:_-hVIiGyvYla_0SjAhTKX1LDn3UgdhWZ5gnozv31zMU"
+    #Næste gang lav env fil
     }
     response = requests.get(url, params=API_parameters, headers=headers)
     if not response.ok:  ### Returns false if response error is 400+
